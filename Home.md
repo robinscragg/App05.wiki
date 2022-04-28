@@ -18,10 +18,10 @@ or
 
 The game must contain the following basic general features
 ## Basic Features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+1. The player can move a character around the screen to get keys.
+2. Other moving characters will try to stop the player getting keys.
+3. As the player proceeds their score can be increased by getting keys.
+4. As the player proceeds their energy will be decreased by walking into an enemy or getting shot by an enemy.
 5. There should be graphical setting or background for the game.
 
 ## Advanced Features
@@ -30,6 +30,7 @@ The game must contain the following basic general features
 8. Some of the moving characters are animated.
 9. The game contains projectiles
 10. The game can spawn enemies
+
 ## Outstanding Features
 11. The game contains sound effects
 12. The game contains music
