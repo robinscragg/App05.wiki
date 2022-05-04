@@ -39,8 +39,17 @@ The game must contain the following basic general features
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 
 ![Use case diagram](https://github.com/robinscragg/App05/blob/master/Screenshots/Use%20case%20diagram.png)
+
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+
+![Move player use case](https://github.com/robinscragg/App05/blob/master/Screenshots/move%20player%20use%20case.png)
+![Pick up key use case](https://github.com/robinscragg/App05/blob/master/Screenshots/pick%20up%20key%20use%20case.png)
+![Player collides with enemy use case](https://github.com/robinscragg/App05/blob/master/Screenshots/player%20collides%20with%20enemy%20use%20case.png)
+![Player collides with rock use case](https://github.com/robinscragg/App05/blob/master/Screenshots/player%20collides%20with%20rock%20use%20case.png)
+![Shoot enemy use case](https://github.com/robinscragg/App05/blob/master/Screenshots/shoot%20enemy%20use%20case.png)
+![Walk through door use case](https://github.com/robinscragg/App05/blob/master/Screenshots/walk%20through%20door%20use%20case.png)
+
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
