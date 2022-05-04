@@ -37,6 +37,8 @@ The game must contain the following basic general features
 
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+
+![Use case diagram](https://github.com/robinscragg/App05/blob/master/Screenshots/Use%20case%20diagram.png)
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (10 marks)
