@@ -52,10 +52,14 @@ The game must contain the following basic general features
 
 # Game Class Diagram (10 marks)
 
-![Part 1](https://github.com/robinscragg/App05/blob/master/Screenshots/class%20digram%20sprites%201.png)
+![Part 1](https://github.com/robinscragg/App05/blob/master/Screenshots/controller%20class%20diagram%201.png)
+![Part 2](https://github.com/robinscragg/App05/blob/master/Screenshots/controller%20class%20diagram%202.png)
 
 # Game Class Diagram (10 marks)
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
+
+![Part 1](https://github.com/robinscragg/App05/blob/master/Screenshots/class%20digram%20sprites%201.png)
+![Part 2](https://github.com/robinscragg/App05/blob/master/Screenshots/class%20diagram%20sprites%202.png)
+
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
