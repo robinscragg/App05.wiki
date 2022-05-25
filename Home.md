@@ -65,6 +65,11 @@ The game must contain the following basic general features
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
+
+![Start](https://github.com/robinscragg/App05/blob/master/Screenshots/start.png)
+![Middle](https://github.com/robinscragg/App05/blob/master/Screenshots/playing.png)
+![Win](https://github.com/robinscragg/App05/blob/master/Screenshots/win.png)
+![Loose](https://github.com/robinscragg/App05/blob/master/Screenshots/loose.png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
