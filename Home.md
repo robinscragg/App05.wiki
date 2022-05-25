@@ -64,8 +64,8 @@ The game must contain the following basic general features
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A table showing quickest winning times at the end 
+2. A maze to walk through to find the key / keys in each room
+3. Weapons and shields to equip to the player
+4. Multiple enemies in each room
+5. Player can't leave room until all enemies are dead
