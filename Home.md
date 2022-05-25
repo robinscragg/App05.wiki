@@ -51,7 +51,9 @@ The game must contain the following basic general features
 ![Walk through door use case](https://github.com/robinscragg/App05/blob/master/Screenshots/walk%20through%20door%20use%20case.png)
 
 # Game Class Diagram (10 marks)
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
+
+![Part 1](https://github.com/robinscragg/App05/blob/master/Screenshots/class%20digram%20sprites%201.png)
+
 # Game Class Diagram (10 marks)
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
